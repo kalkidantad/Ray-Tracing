@@ -4,8 +4,8 @@ from Ray import Ray
 import random
 
 #DEFAULT = 4, 3
-MAX_DEPTH = 1
-NUMBER_OF_SAMPLES = 1
+MAX_DEPTH = 4
+NUMBER_OF_SAMPLES = 3
 
 def shade(ray, hit, scene, depth = 0):
     hit = scene.intersect(ray)
@@ -17,7 +17,7 @@ def shade(ray, hit, scene, depth = 0):
             return emit + attenuation * shade(scattered, hit, scene, depth + 1)
         else:
             return emit
-    return np.array([0.0, 0.0, 0.0])
+    return np.array([0.075, 0.3, 0.714])
 
 def render_image(camera, scene, nx, ny):
     image = np.zeros((ny, nx, 3), np.float32)
