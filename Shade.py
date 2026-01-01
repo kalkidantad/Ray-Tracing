@@ -5,6 +5,8 @@ import random
 
 #DEFAULT = 4, 3
 MAX_DEPTH = 4
+# less noise and smooth look
+# NUMBER_OF_SAMPLES = 70
 NUMBER_OF_SAMPLES = 3
 
 def shade(ray, hit, scene, depth = 0):
